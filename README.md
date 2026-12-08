@@ -1,3 +1,6 @@
-## My Goal
+## Data Engineering Topics
 
-Learn GitHub for Data Engineering projects.
+- Python
+- SQL
+- Snowflake
+- Azure Data Factory
